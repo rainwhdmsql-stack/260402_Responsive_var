@@ -1,0 +1,93 @@
+@import url("reset.css");
+.wrap{
+    width: 100%;
+}
+.inner{
+    width: 100%;
+    max-width: 1200px;
+    /* background-color: aqua; */
+    margin: auto;
+}
+a{
+    color: #fff;
+}
+/* header */
+.header{
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+}
+.header .inner{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hamburger{
+    display: none;
+}
+.menu{
+    width: 40%;
+    max-width: 500px;
+    min-width: 365px;
+
+    background-color: #bebebe;
+    display: flex;
+}
+.menu a{
+    width: calc(100% / 4);
+    text-align: center;
+    background-color: #333;
+    padding: 13px 0;
+}
+.menu a:hover{
+    background-color: #888888;
+}
+/* main */
+.container .inner{
+    
+}
+.card-list{
+    padding: 50px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2%;
+    column-gap: 2%;
+    row-gap: 18px;
+}
+.card-list li{
+    width: calc((100% - 6%) / 4);
+    background-color: beige;
+    padding: 2%;
+}
+@media (max-width:768px){
+    .menu{
+        display: none;
+    }
+    .hamburger{
+        display: block;
+        font-size: 20px;
+    }
+    .inner{
+        padding: 0 20px;
+    }
+    /* main */
+    .card-list li{
+        width: calc((100% - 4%) / 3);
+    }
+}
+/* 560px */
+@media (max-width:560px){
+    .card-list{
+        row-gap: 10px;
+    }
+    .card-list li{
+        width: calc((100% - 2%) / 2);
+    }
+}
+@media (max-width:390px){
+    .card-list li{
+        width: 100%;
+    }
+}

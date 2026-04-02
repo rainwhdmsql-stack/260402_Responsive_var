@@ -1,0 +1,105 @@
+@import url(reset.css);
+.wrap {
+  width: 100%;
+  margin: auto;
+  /* background-color: antiquewhite; */
+}
+a {
+  color: #888888;
+  font-weight: 500;
+  padding: 0px 0;
+}
+.inner {
+  padding: 0 15px;
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+}
+.header .inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  /* background-color: red; */
+}
+.header {
+  width: 100%;
+  padding: 20px 0;
+  background-color: rgb(250, 247, 221);
+}
+.logo {
+  color: #000;
+}
+.hamburger {
+  display: none;
+  font-size: 20px;
+}
+.menu {
+  display: flex;
+  width: 30%;
+  max-width: 760px;
+  min-width: 360px;
+  gap: 5px;
+}
+.menu a {
+  width: calc(100% / 3);
+  text-align: center;
+  padding: 20px 0;
+}
+.menu a:hover {
+  border: 0px solid rgb(199, 199, 199);
+  border-radius: 10px;
+  background-color: rgb(199, 199, 199);
+  color: #fff;
+}
+/* 메인 */
+.card-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  column-gap: 10px;
+  row-gap: 15px;
+  padding: 40px 0;
+}
+.card-list li {
+  width: calc((100% - 40px) / 5);
+  padding: 2%;
+  background-color: rgba(77, 82, 57, 0.5);
+  text-align: center;
+  border-radius: 10px;
+}
+.card-list li a{
+    color: #ffffff;
+    font-size: 17px;
+}
+@media (max-width: 760px) {
+  .menu {
+    display: none;
+  }
+  .hamburger {
+    display: block;
+  }
+  .header .inner {
+    padding: 0 20px 0 10px;
+  }
+  .card-list {
+    padding: 35px 0;
+  }
+  .card-list li {
+    width: calc((100% - 20px) / 3);
+  }
+}
+@media (max-width: 560px) {
+  .card-list li {
+    width: calc((100% - 10px) / 2);
+  }
+  .card-list {
+    padding: 25px 0;
+  }
+}
+@media (max-width: 560px) {
+  .card-list li {
+    width: 100%;
+  }
+}
